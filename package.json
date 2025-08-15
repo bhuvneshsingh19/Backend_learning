@@ -126,7 +126,6 @@
     "node-fetch": "^2.7.0",
     "node-gyp-build": "^4.8.4",
     "nodemailer": "^7.0.5",
-    "nodemon": "^3.1.10",
     "normalize-path": "^3.0.0",
     "nth-check": "^2.1.1",
     "object-assign": "^4.1.1",
@@ -185,10 +184,12 @@
     "xtend": "^4.0.2"
   },
   "devDependencies": {
+    "nodemon": "^3.1.10",
     "prettier": "3.6.2"
   },
   "scripts": {
-    "dev": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon index.js",
+    "start": "node index.js"
   },
   "keywords": [
     "udemy",
